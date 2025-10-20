@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job & Internship Lifecycle Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h1>Job Tracker</h1>
+      <p>Track your career journey</p>
+    </div>
+    <nav class="nav-menu">
+      <div class="nav-item active" data-page="add-job">
+        <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+        </svg>
+        <span>Add Job</span>
+      </div>
+      <div class="nav-item" data-page="view-jobs">
+        <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+        </svg>
+        <span>View All Jobs</span>
+      </div>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Add Job Page -->
+    <div id="add-job" class="page active">
+      <div class="content-header">
+        <h2>Add New Opportunity</h2>
+        <p>Track a new job or internship application</p>
+      </div>
+      <div class="form-container">
+        <div class="form-wrapper">
+          <form id="add-job-form">
+            <div class="form-group">
+              <label for="company">Company Name</label>
+              <input type="text" id="company" name="company" placeholder="Enter company name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="position">Position Title</label>
+              <input type="text" id="position" name="position" placeholder="Enter position title" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="status">Application Status</label>
+              <select id="status" name="status" required>
+                <option value="applied">Applied</option>
+                <option value="interviewing">Interviewing</option>
+                <option value="offered">Offered</option>
+                <option value="rejected">Rejected</option>
+                <option value="accepted">Accepted</option>
+              </select>
+            </div>
+            
+            <button type="submit" class="btn-submit">Add Job Listing</button>
+            <div id="success-message" class="success-message">
+              ✓ Job added successfully!
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- View Jobs Page -->
+    <div id="view-jobs" class="page">
+      <div class="content-header">
+        <h2>All Tracked Jobs</h2>
+        <p>View and manage your job applications</p>
+      </div>
+      <div class="table-container">
+        <table id="jobs-table">
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Position</th>
+              <th>Status</th>
+              <th>Date Added</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="jobs-tbody">
+            <!-- Jobs will be inserted here -->
+          </tbody>
+        </table>
+        
+        <div id="empty-state" class="empty-state">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+          <h3>Nothing to track yet. </h3>
+          <p>Start by adding your first job application</p>
+        </div>
+      </div>
+    </div>
+    
+</main>
+
+    <footer>
+        
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
